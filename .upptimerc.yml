@@ -16,6 +16,8 @@ sites:
     url: https://hack.ioittenet.com
   - name: IOIT ACM Youth Parliament 
     url: https://yp.ioit.acm.org
+  - name: Roomline
+    url: https://roomline.ioit.acm.org/api/floors
 
 status-website:
   cname: status.ioit.acm.org
