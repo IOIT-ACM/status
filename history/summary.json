@@ -61,22 +61,23 @@
     "url": "https://links.ioit.acm.org",
     "icon": "https://icons.duckduckgo.com/ip3/links.ioit.acm.org.ico",
     "slug": "ioit-acm-link-shortener",
-    "status": "up",
+    "status": "down",
     "uptime": "98.75%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.80%",
     "uptimeYear": "98.75%",
-    "time": 314,
-    "timeDay": 344,
-    "timeWeek": 267,
-    "timeMonth": 288,
-    "timeYear": 314,
+    "time": 313,
+    "timeDay": 276,
+    "timeWeek": 260,
+    "timeMonth": 285,
+    "timeYear": 313,
     "dailyMinutesDown": {
       "2026-09-16": 952,
       "2026-09-15": 862,
       "2026-10-21": 346,
-      "2026-12-10": 86
+      "2026-12-10": 86,
+      "2026-12-22": 0
     }
   },
   {
@@ -138,19 +139,20 @@
     "url": "https://roomline.ioit.acm.org/api/floors",
     "icon": "https://icons.duckduckgo.com/ip3/roomline.ioit.acm.org.ico",
     "slug": "roomline",
-    "status": "up",
-    "uptime": "99.53%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.54%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.53%",
-    "uptimeYear": "99.53%",
-    "time": 285,
-    "timeDay": 334,
-    "timeWeek": 281,
-    "timeMonth": 285,
-    "timeYear": 285,
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.54%",
+    "time": 278,
+    "timeDay": 251,
+    "timeWeek": 268,
+    "timeMonth": 278,
+    "timeYear": 278,
     "dailyMinutesDown": {
-      "2026-12-10": 86
+      "2026-12-10": 86,
+      "2026-12-22": 0
     }
   }
 ]
